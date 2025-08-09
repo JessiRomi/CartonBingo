@@ -1,0 +1,140 @@
+/* Estilos generales  */
+body {
+    font-family: "Rubik", sans-serif;
+    background-color: rgba(46, 111, 64, 0.16);
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra el contenido principal horizontalmente */
+    padding: 20px;
+    margin: 0;
+}
+
+/* Estilo para el título */
+h1 {
+    color: #333;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Estilo del subtítulo */
+p {
+    margin: 0;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Contenedor principal del cartón */
+.bingo-card-container {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin-bottom: 20px; /* Separa el cartón del contenedor de botones */
+    text-align: center;
+    width: 350px;
+}
+
+/* Encabezado del cartón */
+.bingo-header {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    font-size: 24px;
+    font-weight: 500;
+    color: #680393;
+    margin-bottom: 10px;
+}
+
+/* Estilos del cartón */
+#bingo-card {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 5px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    padding: 5px;
+    width: 100%;
+    height: 350px;
+}
+
+/* Estilos de cada celda con un número */
+.bingo-cell {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-weight: 500;
+    background-color: #e9e9e9;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.bingo-cell:hover {
+    background-color: #dcdcdc;
+}
+
+/* Estilo para la celda marcada */
+.bingo-cell.marked {
+    background-color: #a32ab1;
+    color: white;
+    text-decoration: line-through;
+}
+
+/* Estilo para el espacio de estrella */
+.free-space {
+    background-color: #fff !important;
+    color: #a32ab1;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: default;
+}
+
+.free-space::before {
+    content: '★';
+    color: #a32ab1;
+    font-size: 30px;
+}
+
+.free-space.marked {
+    background-color:#a32ab1 !important;
+}
+
+/* Contenedor de botones */
+.buttons-container {
+    display: flex;
+    padding: 0 20px;
+    justify-content: space-between; 
+    width: 350px;
+    gap: 70px; /* espacio entre los botones */
+}
+
+/* Estilos para los botones */
+#new-card-button, #check-bingo-button {
+    flex-grow: 1; 
+    padding: 8px 16px;
+    font-size: 16px;
+    color: white;
+    background-color:#a32ab1;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    font-family: "Rubik", sans-serif;
+}
+
+#new-card-button:hover, #check-bingo-button:hover {
+    background-color:#4f0d57;
+}
+
+footer {
+    width: 100%; 
+    height: 60px; 
+    color: rgb(5, 5, 5); 
+    font-weight: 600;
+    font-size: 0.9em;
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    margin-top: 50px;
+}
